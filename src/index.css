@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+/* Aloja Font */
+@font-face {
+  font-family: 'Aloja';
+  src: url('/fonts/Aloja-Light.woff') format('woff'),
+       url('/fonts/Aloja-Light.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-aloja {
+  font-family: 'Aloja', sans-serif;
+}
+
+/* Smooth scroll behavior */
+@supports (scroll-behavior: smooth) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
